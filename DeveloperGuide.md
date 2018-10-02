@@ -26,7 +26,7 @@ Discuss all issues related to a PR in the comments to the PR.
 * We use [semantic versioning](https://semver.org) MAJOR.MINOR.PATCH (i.e., briefly, major revision changes whenever the API changes in backwards-incompatible manner, MINOR changes for new features, PATCH changes for fixes that correct functionality; as long as MAJOR == 0, we can break the API with increasing MINOR.)
 * Releases are cut from the master branch and tagged with *release-MAJOR.MINOR.PATCH* (note: the release tag *determines* the tag because we use [versioneer](https://github.com/warner/python-versioneer/blob/master/INSTALL.md#post-installation-usage), which obtains the release number from the git tag; the git tag *must* contain the prefix **release-**). We do from the master branch:
 
-    2. `git tag release-<major>.<minor>.<patch>`    
+    1. `git tag release-<major>.<minor>.<patch>`    
     2. `python setup.py sdist bdist_wheel`
     3. `twine upload dist/*`
  
