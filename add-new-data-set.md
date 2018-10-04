@@ -22,5 +22,10 @@ If your data set does not follow the same pattern as the example above (where ea
 The `RemoteFileMetadata` is used by `base._fetch_remote()`. Typically you will have a local copy of the files during testing. You can compute the SHA256 with the following code:
 ```python
 import MDAnalysisData.base
-MDAnalysisData.base._sha256(filename)
+MDAnalysisData.base._sha256(FILENAME)
+```
+
+or from the commandline
+```bash
+ python -c 'import MDAnalysisData; print(MDAnalysisData.base._sha256("FILENAME"))'
 ```
