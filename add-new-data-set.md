@@ -1,5 +1,5 @@
 Adding a new data set requires:
-1. Put the data on [figshare](https://figshare.com/) (or another archive-grade repository such as [zenodo](https://zenodo.org/) or [DataDryad](https://www.datadryad.org/); some university also provide digital repositories that are suitable). The site must provide stable download links and may not change the content during download because we store a SHA256 checksum. **Make sure to choose an Open Data compatible license.** (CC0 or CC-BY preferred)
+1. Put the data on [figshare](https://figshare.com/) (or another archive-grade repository such as [zenodo](https://zenodo.org/) or [DataDryad](https://www.datadryad.org/); some university also provide digital repositories that are suitable). The site must provide stable download links and may not change the content during download because we store a SHA256 checksum. **Make sure to choose an [Open Data](https://opendatacommons.org/) compatible license.** (CC0 or CC-BY preferred)
 2. Add a Python module such as [MDAnalysisData/adk_equilibrium.py](https://github.com/MDAnalysis/MDAnalysisData/blob/master/MDAnalysisData/adk_equilibrium.py); in many cases you can copy the module and adapt
    - text
    - `NAME`: name of the data set; will be used as a file name so do not use spaces etc
