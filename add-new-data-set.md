@@ -14,6 +14,7 @@ Adding a new data set requires:
    - docs of the `fetch_NAME` function
 3. Add a description file such as [MDAnalysisData/descr/adk_equilibrium.rst](https://github.com/MDAnalysis/MDAnalysisData/blob/master/MDAnalysisData/descr/adk_equilibrium.rst); copy this file and adapt. **Make sure to add license information.**
 4. Import your `fetch_NAME` function in [MDAnalysisData/datasets.py](https://github.com/MDAnalysis/MDAnalysisData/blob/master/MDAnalysisData/datasets.py).
+5. Add docs in restructured text format under `docs/` (take existing files as examples).
 
 If your data set does not follow the same pattern as the example above (where each file is downloaded separately) then you have to write your own `fetch_NAME()` function. E.g., you might download a tar file and then unpack the file yourself. Use scikit-learn's [sklearn/datasets](https://github.com/scikit-learn/scikit-learn/tree/master/sklearn/datasets) as examples, make sure that your function sets appropriate attributes in the returned Bunch of records, and fully document what is returned.
 
