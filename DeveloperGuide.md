@@ -37,6 +37,7 @@ Discuss all issues related to a PR in the comments to the PR.
   * pip: see above with `twine`
   * source tarballs on GitHub: create a release from the tag (just add some text)
   * zenodo tarballs and DOIs are automatically minted
+  * conda package is automatically created
 
 <!--
 * Docs are managed on mdanalysis.org (only the latest develop) and ReadTheDocs (releases and latest) and automatically update.
