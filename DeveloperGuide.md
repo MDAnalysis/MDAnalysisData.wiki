@@ -17,7 +17,7 @@ Development happens on the *master* branch. The master branch is supposed to be 
 
 ## Contributing
 
-Fork the repository and [[create a PR|How to do PRs]] or, if you have write access to the repo, create a branch in the repo. Name the branch *issue-XXX-SUMMARY* where you typically reference an issue in the issue tracker and *SUMMARY* is a very short description, e.g., *issue-10-dx*.
+Fork the repository and [create a PR](http://makeapullrequest.com/) or, if you have write access to the repo, create a branch in the repo. Name the branch *issue-XXX-SUMMARY* where you typically reference an issue in the issue tracker and *SUMMARY* is a very short description, e.g., *issue-10-dx*.
 
 Discuss all issues related to a PR in the comments to the PR. 
 
