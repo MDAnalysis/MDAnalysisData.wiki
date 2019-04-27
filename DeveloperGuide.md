@@ -37,8 +37,5 @@ Discuss all issues related to a PR in the comments to the PR.
   * pip: see above with `twine`
   * source tarballs on GitHub: create a release from the tag (just add some text)
   * zenodo tarballs and DOIs are automatically minted
-  * conda package is automatically created when a new PyPi release is published (see [conda-forge/mdanalysisdata-feedstock](https://github.com/conda-forge/mdanalysisdata-feedstock))
-
-<!--
-* Docs are managed on mdanalysis.org (only the latest develop) and ReadTheDocs (releases and latest) and automatically update.
--->
+  * conda package is automatically created when a new PyPi release is published. Go to [conda-forge/mdanalysisdata-feedstock](https://github.com/conda-forge/mdanalysisdata-feedstock) and look for a PR by a bot. Review the PR and merge if all ok.
+* Docs are published on https://www.mdanalysis.org/MDAnalysisData (only the latest develop) and are automatically uploaded via travis.
