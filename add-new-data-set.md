@@ -1,4 +1,15 @@
 # Outline
+MDAnalysisData does _not_ store files and trajectories. Instead, it provides accessor code to seamlessly download (and cache) files from archives.
+
+When you contribute data then you have to do two things
+1. **deposit data in an archive** under an [Open Data](https://opendatacommons.org/) compatible license (CC0 or CC-BY preferred)
+
+   We currently have code to work with [figshare](https://figshare.com/) but it should be straightforward to add code to work with other archive-grade repositorie such as [zenodo](https://zenodo.org/) or [DataDryad](https://www.datadryad.org/). 
+2. **write accessor code** in MDAnalysisData
+
+   The accessor code needs the stable archive URL(s) for your files and SHA256 checksums to check the integrity for any downloaded files. You will also add a description of your data set.
+
+# Process
 
 Adding a new data set requires:
 1. Put the data on [figshare](https://figshare.com/) (or another archive-grade repository such as [zenodo](https://zenodo.org/) or [DataDryad](https://www.datadryad.org/); some university also provide digital repositories that are suitable). The site must provide stable download links and may not change the content during download because we store a SHA256 checksum. **Make sure to choose an [Open Data](https://opendatacommons.org/) compatible license.** (CC0 or CC-BY preferred)
