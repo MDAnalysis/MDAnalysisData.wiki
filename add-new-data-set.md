@@ -1,3 +1,9 @@
+Now see docs https://www.mdanalysis.org/MDAnalysisData/contributing.html
+
+
+***
+
+
 # Outline
 MDAnalysisData does _not_ store files and trajectories. Instead, it provides accessor code to seamlessly download (and cache) files from archives.
 
